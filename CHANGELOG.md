@@ -2,6 +2,24 @@
 
 All notable changes to Duplicate File Finder will be documented in this file.
 
+## [9.2.5] - December 2026
+
+- Fixed an issue where the "Choose" button in the Open dialog could behave incorrectly in some cases when adding folders to scan.
+- In Merge Folders, choosing a tag color for merged files now works properly.
+- A few minor fixes.
+
+## [9.2.4]
+
+- Fixed a rare issue where the category bars shown during a scan could be filled in incorrectly with several displays connected.
+- Scanning is a little faster.
+
+## [9.2.3]
+
+- Saving and restoring scan results is now faster and more reliable, so you can pick up where you left off.
+- Duplicate File Finder works better on macOS 27.
+- Translations throughout the app read more naturally.
+- Fixed a number of issues to keep things stable.
+
 ## [9.2] - June 2026
 
 - A redesigned start screen makes adding folders and starting a scan easier than ever.
