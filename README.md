@@ -2,11 +2,14 @@
 
 > Find and remove duplicate files to free up disk space on your Mac.
 
-[![macOS](https://img.shields.io/badge/macOS-10.13%2B-blue)](#system-requirements)
-[![Version](https://img.shields.io/badge/version-9.2-green)](#changelog)
-[![App Store](https://img.shields.io/badge/Mac_App_Store-★★★★★-brightgreen)](#)
+[![macOS](https://img.shields.io/badge/macOS-12.0%2B-blue)](#system-requirements)
+[![Version](https://img.shields.io/badge/version-9.2.5-green)](#changelog)
+[![Mac App Store](https://img.shields.io/badge/Mac_App_Store-free-brightgreen)](https://apps.apple.com/us/app/duplicate-file-finder-remover/id1032755628?mt=12)
 
 Duplicate File Finder scans your Mac, external drives, and cloud storage to find exact duplicates and similar files — then helps you safely remove them and reclaim disk space.
+
+> **This is the official Duplicate File Finder repository from Nektony.**
+> Duplicate File Finder is distributed only from the [Mac App Store](https://apps.apple.com/us/app/duplicate-file-finder-remover/id1032755628?mt=12) and [nektony.com](https://nektony.com/duplicate-finder-free). See [Download](#download).
 
 ## Key Features
 
@@ -41,7 +44,7 @@ Duplicate File Finder scans your Mac, external drives, and cloud storage to find
 
 | | |
 |---|---|
-| **OS** | macOS 10.13 or later |
+| **OS** | macOS 12.0 (Monterey) or later |
 | **Architecture** | Intel & Apple Silicon |
 
 ## Download
@@ -49,6 +52,10 @@ Duplicate File Finder scans your Mac, external drives, and cloud storage to find
 **[Download from Mac App Store](https://apps.apple.com/us/app/duplicate-file-finder-remover/id1032755628?mt=12)** — Free version available
 
 **[Download from Website](https://nektony.com/duplicate-finder-free/download)**
+
+Duplicate File Finder is distributed **only** from the Mac App Store and nektony.com. Nektony does not publish app builds on GitHub or on any other website. The only files we publish here are the open evaluation datasets and scripts listed below.
+
+Any other repository or download page that offers "Duplicate File Finder Pro", "full version", "unlocked" or a cracked build is **not ours**. Such files may contain malware. If you see one, please let us know at [support@nektony.com](mailto:support@nektony.com).
 
 ## Why GitHub?
 
@@ -76,10 +83,30 @@ We've published a transparent, open methodology for evaluating duplicate finder 
 Prefer the command line? [`scripts/nektony_find_duplicates.sh`](scripts/) finds exact duplicates via MD5 hashing — no app install required. See [scripts/README.md](scripts/README.md) for usage, requirements, and what it does (and doesn't) do.
 
 > This script only finds and reports duplicates — it doesn't delete anything. For similarity matching (near-duplicate photos/audio) and safe Trash-based removal with undo, use the app above.
-> 
+
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for version history.
+### Version 9.2.5 — December 2026
+
+- Fixed an issue where the "Choose" button in the Open dialog could behave incorrectly in some cases when adding folders to scan
+- In Merge Folders, choosing a tag color for merged files now works properly
+- A few minor fixes
+
+### Version 9.2.4
+
+- Fixed a rare issue where the category bars shown during a scan could be filled in incorrectly with several displays connected
+- Scanning is a little faster
+
+### Version 9.2.3
+
+- Saving and restoring scan results is now faster and more reliable, so you can pick up where you left off
+- Works better on macOS 27
+- Translations throughout the app read more naturally
+- Fixed a number of issues to keep things stable
+
+Got a tricky case with duplicates? Send it to [support@nektony.com](mailto:support@nektony.com).
+
+*For full version history, see [CHANGELOG.md](CHANGELOG.md)*
 
 ## Support
 
